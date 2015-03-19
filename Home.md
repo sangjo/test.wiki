@@ -5,4 +5,7 @@ Welcome to the test wiki!
 * test1
 * test2
 ## header2-2
-* [Page 1]
+* qwefwe
+[Page 1]
+[Page 1](http://www.naver.com/)
+[[PAGE 1|Page 1]]
