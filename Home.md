@@ -5,4 +5,4 @@ Welcome to the test wiki!
 * test1
 * test2
 ## header2-2
-* [Sub page 1]
+* [page 1]
